@@ -15,3 +15,5 @@ map and the lock IMEI blurred), then the whole system: Bluetooth, the lock's 4G 
 lock server and Firebase, alarm pushes, commands back to the lock, and the admin website: [video/mariabike-app-explainer.mp4](video/mariabike-app-explainer.mp4)
 
 Direct link: https://tahirkazmi72.github.io/maribike-admin/video/mariabike-app-explainer.mp4
+
+High quality (1080p): https://tahirkazmi72.github.io/maribike-admin/video/mariabike-how-it-works-HQ.mp4
